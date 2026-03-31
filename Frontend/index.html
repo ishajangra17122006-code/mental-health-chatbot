@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>MindCare AI - Home</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>MindCare AI</h1>
+    <p>Your 24/7 Mental Well-being Partner</p>
+</header>
+
+<nav>
+    <a href="chat.html">Chat Support</a>
+    <a href="mood.html">Mood Tracker</a>
+    <a href="history.html">History</a>
+</nav>
+
+<section>
+    <h2>Welcome</h2>
+    <p>Get 24/7 chatbot support, track your mood, practice guided exercises and stay emotionally healthy.</p>
+
+    <div class="features">
+        <div>✔ Anonymous Conversation</div>
+        <div>✔ Mood Tracking</div>
+        <div>✔ Guided Exercises</div>
+        <div>✔ Emergency Alerts</div>
+    </div>
+<h2>Guided Wellness Exercises</h2>
+
+<div class="exercise-container">
+
+    <h3 id="exerciseTitle">Breathing Exercise</h3>
+
+    <div id="circle"></div>
+
+    <p id="exerciseText">Click Start</p>
+
+    <audio id="breathSound" loop>
+        <source src="https://www.soundjay.com/human/sounds/deep-breath-01.mp3" type="audio/mpeg">
+    </audio>
+
+    <button onclick="startExercise()">Start</button>
+    <button onclick="stopExercise()">Stop</button>
+    <button onclick="nextExercise()">Next Exercise</button>
+
+</div>
+
+<h2>Emergency Support</h2>
+<div class="emergency">
+    <p>If you are feeling overwhelmed, please reach out immediately:</p>
+    <a href="tel:9152987821">📞 Kiran Mental Health Helpline (India) - 9152987821</a><br>
+    <a href="tel:18602662345">📞 iCall Emotional Support - 1860 266 2345</a>
+</div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

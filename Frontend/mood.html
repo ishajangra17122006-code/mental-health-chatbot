@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Mood Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Mood Tracker</h1>
+</header>
+
+<section>
+<form id="moodForm">
+
+<p>1. How do you feel today?</p>
+<select name="q1">
+<option value="1">Very Sad</option>
+<option value="2">Sad</option>
+<option value="3">Neutral</option>
+<option value="4">Happy</option>
+<option value="5">Very Happy</option>
+</select>
+
+<p>2. Energy Level?</p>
+<select name="q2">
+<option value="1">Very Low</option>
+<option value="2">Low</option>
+<option value="3">Normal</option>
+<option value="4">High</option>
+<option value="5">Very High</option>
+</select>
+
+<p>3. Stress Level?</p>
+<select name="q3">
+<option value="1">Very High</option>
+<option value="2">High</option>
+<option value="3">Moderate</option>
+<option value="4">Low</option>
+<option value="5">Very Low</option>
+</select>
+
+<p>4. Sleep Quality?</p>
+<select name="q4">
+<option value="1">Very Poor</option>
+<option value="2">Poor</option>
+<option value="3">Okay</option>
+<option value="4">Good</option>
+<option value="5">Excellent</option>
+</select>
+
+<p>5. Motivation Level?</p>
+<select name="q5">
+<option value="1">Very Low</option>
+<option value="2">Low</option>
+<option value="3">Average</option>
+<option value="4">High</option>
+<option value="5">Very High</option>
+</select>
+
+<p>6. Anxiety Level?</p>
+<select name="q6">
+<option value="1">Very High</option>
+<option value="2">High</option>
+<option value="3">Moderate</option>
+<option value="4">Low</option>
+<option value="5">Very Low</option>
+</select>
+
+<button type="button" onclick="calculateMood()">Check Mood</button>
+
+</form>
+
+<h2 id="result"></h2>
+
+<canvas id="moodCanvas" width="150"
+height="150"></canvas>
+
+<a href="index.html" class="back">⬅ Back to Home</a>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
